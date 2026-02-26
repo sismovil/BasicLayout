@@ -42,9 +42,20 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             BasicLayoutTheme {
-
+                MainScreen(modifier = Modifier)
             }
         }
+    }
+}
+
+@Composable
+fun MainScreen(modifier: Modifier){
+    Column() {
+        SearchBar(Modifier.padding(horizontal = 16.dp))
+        AlignYourBodyElement(
+            text = R.string.ab1_inversions,
+            drawable = R.drawable.ab1_inversions,
+        )
     }
 }
 
